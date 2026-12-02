@@ -4,10 +4,10 @@
 
 
 
-<h1 align="center">Money Printing Sim</h1>
+<h1 align="center">MoneyJet</h1>
 
 <p align="center">
-MoneyJet is a work-in-progress incremental game written in p5.js. Your goal is to make as much money as possible; along the way you will collect upgrades, earn achievements and more!</p>
+MoneyJet is an incremental game written in p5.js. Your goal is to make as much money as possible; along the way you will collect upgrades, earn achievements and more!</p>
 
 Idea
 --------
