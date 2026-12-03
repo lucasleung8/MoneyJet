@@ -1,4 +1,4 @@
-// Money Printing Sim
+// MoneyJet
 // Description: An incremental game similar to Cookie Clicker, but printing money instead of cookies.
 // Author: Lucas Leung
 // Date: 16 June 2023
@@ -224,7 +224,7 @@ function gameTitle() {
   fill(gameTitleColor);
   textSize(gameTitleSize);
   textFont(gameTitleFont);
-  text("Money Printing Sim", gameTitlePosX, gameTitlePosY);
+  text("MoneyJet", gameTitlePosX, gameTitlePosY);
   image(gameLogo, gameTitlePosX, gameTitlePosY / 2.1, gameTitleSize + gameTitleSize / 2.6, gameTitleSize + gameTitleSize / 2.6);
 }
 
@@ -719,7 +719,7 @@ function aboutScreen() {
   aboutTextPosY = windowHeight / 2;
   textSize(32);
   textFont(regularFont);
-  text("Money Printing Sim is my first ever attempt at creating a somewhat polished game. As I've always been drawn to games that involve calculations, data, stats, etc., I was inspired by incremental games the likes of Cookie Clicker and Clicker Heroes.", 650, 150, windowWidth, windowHeight);
+  text("MoneyJet is my first ever attempt at creating a somewhat polished game. As I've always been drawn to games that involve calculations, data, stats, etc., I was inspired by incremental games the likes of Cookie Clicker and Clicker Heroes.", 650, 150, windowWidth, windowHeight);
   // loops through all text in the array and display them
   for (let i = 0; i < aboutText.length; i++) {
     text(aboutText[i], 650, aboutTextPosY, windowWidth / 1.04, windowHeight / 1.07);
